@@ -1,4 +1,4 @@
-# Atom-dark-sexy-dim-theme-syntax
+# Atom-dark-sexy-dim-ui-theme
 
 This theme is a fork of [seti-themes](https://github.com/jesseweed/seti-ui).
 
